@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="FounderOS: tests your startup idea before you build it">
+
 # FounderOS: The Execution System
 
 <p align="center">
